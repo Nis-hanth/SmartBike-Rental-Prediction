@@ -1,0 +1,2 @@
+timestamp,date,hour,predicted_demand,actual_demand,weather,temperature,humidity
+2026-12-15 15:49:43,2026-12-15,14,314,0.0,Clear,0.5,0.5
